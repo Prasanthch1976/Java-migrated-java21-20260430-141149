@@ -2,7 +2,7 @@
 name: "CodeQL"
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   push:
     branches:
       - master
